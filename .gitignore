@@ -1,0 +1,10 @@
+# MATLAB generated files
+*.asv
+*.m~
+*.autosave
+*.slxc
+slprj/
+codegen/
+
+# Locally generated study results
+radius_study_results/
